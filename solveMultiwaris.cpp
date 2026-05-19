@@ -30,11 +30,11 @@ public:
     }
 };
 
-class budi : public pekerja, public pelajar {
+class budi : public pekerja, public pelajar {   // class budi menggabungkan peran sebagai pekerja dan pelajar
 public:
     budi(int pUmur) :
         pekerja(pUmur),
-        pelajar(pUmur),
+        pelajar(pUmur)
     {
         cout << "Budi dibuat\n" << endl;
     }
