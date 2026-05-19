@@ -13,7 +13,7 @@ public:
         cout << "Hallo saya Function dari base class";
     }
 };
-class derivedClass : public baseClass1 {
+class derivedClass : public baseClass1 {    // menunjukkan proses overriding method
 public:
     void perkenalan() {
         cout << "Hallo saya Function dari derived class";
