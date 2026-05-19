@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-
+// perbaikan struktur program abstraksi
 class AbstraksiKlas {
 private:
     string x, y;
