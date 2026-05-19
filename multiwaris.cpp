@@ -18,7 +18,7 @@ public:
         cout << "pekerja dibuat\n" << endl;
     }
 };
-class pelajar : virtual public orang {
+class pelajar : virtual public orang {  // class turunan kedua
 public:
     pelajar(int pUmur) :
         orang(pUmur)
