@@ -16,7 +16,7 @@ public:
     }
 };
 
-class lia :public seseorang {
+class lia :public seseorang {   // class turunan untuk menampilkan pesan dari lia
 public:
     void pesan() {
         cout << "Pesan dari lia" << endl;
