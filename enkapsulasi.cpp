@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+// konsep enkapsulasi pada data lampu
 class remoteLampu {
 private:
     string saklarNo[10];
