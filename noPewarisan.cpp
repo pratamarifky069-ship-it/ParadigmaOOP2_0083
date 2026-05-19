@@ -19,7 +19,7 @@ public:
         cout << "Hallo saya Function dari derived class";
     }
 };
-int main() {
+int main() {    // menjalankan obyek dari derived class untuk melihat hasil overriding
     derivedClass a;
     a.perkenalan();
     
