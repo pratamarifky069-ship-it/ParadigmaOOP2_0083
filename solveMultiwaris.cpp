@@ -40,7 +40,7 @@ public:
     }
 };
 
-int main() {
+int main() {    // menjalankan obyek budi untuk melihat urutan proses yang terjadi
     budi a(12);
     return 0;
 }
