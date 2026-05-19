@@ -9,7 +9,7 @@ public:
 };
 class derivedClass : public baseClass {
 public:
-    void perkenalan1() {
+    void perkenalan1() {    // function tambahan pada derived class
         cout << "Hallo saya Function dari derived Class";
     }
 };
