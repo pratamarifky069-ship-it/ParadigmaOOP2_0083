@@ -10,7 +10,7 @@ public:
         cout << "orang dibuat dengan umur" << umur << "\n" << endl;
     }
 };
-class pekerja : virtual public orang {
+class pekerja : virtual public orang {  // class turunan pertama
 public:
     pekerja(int pUmur) :
         orang(pUmur)
