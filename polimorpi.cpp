@@ -9,7 +9,7 @@ public:
     //  }
 };
 
-class joko :public seseorang {
+class joko :public seseorang {  // class turunan untuk menampilkan pesan dari joko
 public:
     void pesan(){
         cout << "Pesan dari joko" << endl;
